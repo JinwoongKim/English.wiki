@@ -1,0 +1,1 @@
+[Writing Tips](http://www.cis.upenn.edu/~stevez/writing-tips.html)
